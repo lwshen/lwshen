@@ -59,11 +59,11 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-Other             18 hrs 40 mins        ████████▓░░░░░░░░░░░░░░░░   34.64 %
-Markdown          15 hrs 23 mins        ███████░░░░░░░░░░░░░░░░░░   28.55 %
-TypeScript        5 hrs 39 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.49 %
-Vue               2 hrs 16 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.22 %
-Text              2 hrs 5 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 %
+Other             18 hrs 39 mins        █████████░░░░░░░░░░░░░░░░   35.65 %
+Markdown          15 hrs 38 mins        ███████▒░░░░░░░░░░░░░░░░░   29.87 %
+TypeScript        4 hrs 56 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.45 %
+Vue               2 hrs 16 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 %
+Text              2 hrs 5 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 %
 ```
 
 <!--END_SECTION:waka-->
