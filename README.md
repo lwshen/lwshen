@@ -59,11 +59,11 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     15 hrs 31 mins        █████████░░░░░░░░░░░░░░░░   35.34 %
-Other        11 hrs 12 mins        ██████▒░░░░░░░░░░░░░░░░░░   25.52 %
-TypeScript   8 hrs 11 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.65 %
-Vue          2 hrs 46 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.31 %
-Python       2 hrs 13 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.06 %
+Markdown     12 hrs 21 mins        ████████▓░░░░░░░░░░░░░░░░   34.31 %
+Other        8 hrs 48 mins         ██████░░░░░░░░░░░░░░░░░░░   24.44 %
+TypeScript   8 hrs 11 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.72 %
+Vue          2 hrs 46 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 %
+Python       1 hr 31 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.21 %
 ```
 
 <!--END_SECTION:waka-->
