@@ -59,11 +59,11 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-Other        22 hrs 26 mins        ██████████████▒░░░░░░░░░░   56.73 %
-Markdown     10 hrs 43 mins        ██████▓░░░░░░░░░░░░░░░░░░   27.10 %
-TypeScript   2 hrs 50 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   07.18 %
-Python       1 hr 42 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 %
-JSON         22 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.94 %
+Other        26 hrs 22 mins        █████████████░░░░░░░░░░░░   51.90 %
+Markdown     11 hrs 5 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.82 %
+JSON         5 hrs 18 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.45 %
+TypeScript   3 hrs 24 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.72 %
+Python       2 hrs 5 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 %
 ```
 
 <!--END_SECTION:waka-->
